@@ -1,0 +1,15 @@
+services:
+  linux-lab:
+    build: .
+    container_name: linux-lab
+    hostname: linux-lab
+    privileged: true
+    security_opt:
+      - seccomp:unconfined
+    cgroup: host
+    working_dir: /root/projects/go-container
+    volumes:
+      - /Users/sifatul/projects:/root/projects
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
