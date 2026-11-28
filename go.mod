@@ -1,3 +1,3 @@
 module github.com/sifatulrabbi/go-container
 
-go 1.24.4
+go 1.27
